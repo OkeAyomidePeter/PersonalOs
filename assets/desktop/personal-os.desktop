@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Personal OS
+Comment=A private, local-first personal development instrument
+Exec=personal-os
+Icon=personal-os
+Terminal=false
+Categories=Utility;Education;
+StartupWMClass=personal-os
