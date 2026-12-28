@@ -105,7 +105,6 @@ For Debian (`.deb`) packaging status, prerequisites, and verification steps, see
 | [`docs/BUILDING_AND_DISTRIBUTION.md`](docs/BUILDING_AND_DISTRIBUTION.md) | Build prerequisites, dev/release builds, runtime directories, Debian `.deb` packaging plan, and troubleshooting |
 | [`docs/IMPLEMENTATION_NOTES.md`](docs/IMPLEMENTATION_NOTES.md) | Chronological engineering log and verification notes |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Local setup, code rules, testing expectations, design guidelines, and PR checklist |
-| [`SCREENSHOTS.md`](SCREENSHOTS.md) | Complete checklist of screenshots to capture and where each image goes |
 
 ## Contributing
 
