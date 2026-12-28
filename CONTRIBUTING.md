@@ -16,7 +16,7 @@ Where a rule comes directly from the repository configuration or [`AGENTS.md`](A
 ## Local Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/OkeAyomidePeter/PersonalOs.git
 cd PersonalOs
 cargo run
 ```

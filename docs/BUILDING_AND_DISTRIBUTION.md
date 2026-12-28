@@ -140,8 +140,8 @@ This generates `dist/apt-repo/` containing:
 Host the contents of `dist/apt-repo/` on any static HTTPS host (such as GitHub Pages). End users only need to add it once:
 
 ```bash
-curl -fsSL https://<your-apt-url>/personal-os.gpg | sudo tee /etc/apt/keyrings/personal-os.gpg >/dev/null
-echo "deb [signed-by=/etc/apt/keyrings/personal-os.gpg] https://<your-apt-url> stable main" | sudo tee /etc/apt/sources.list.d/personal-os.list
+curl -fsSL https://okeayomidepeter.github.io/PersonalOs/personal-os.gpg | sudo tee /etc/apt/keyrings/personal-os.gpg >/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/personal-os.gpg] https://okeayomidepeter.github.io/PersonalOs stable main" | sudo tee /etc/apt/sources.list.d/personal-os.list
 sudo apt update && sudo apt install personal-os
 ```
 

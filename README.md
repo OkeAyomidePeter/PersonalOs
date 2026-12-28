@@ -73,7 +73,7 @@ Show: Dark slate canvas, cream outlines, bright count tiles with dark text, and 
 ### Run locally
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/OkeAyomidePeter/PersonalOs.git
 cd PersonalOs
 cargo run
 ```
