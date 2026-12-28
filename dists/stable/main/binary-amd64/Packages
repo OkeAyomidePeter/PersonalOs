@@ -1,0 +1,19 @@
+Package: personal-os
+Version: 0.1.0
+Architecture: amd64
+Maintainer: OkeAyomidePeter
+Installed-Size: 23316
+Depends: libc6, libgcc-s1, libx11-6, libxcb1, libxkbcommon0, libwayland-client0, libgl1, xdg-desktop-portal
+Filename: pool/main/personal-os_0.1.0_amd64.deb
+Size: 7897290
+MD5sum: e00f32e2d39428c42867e2317961e71d
+SHA1: 81f6c2fd4f0188eb97f086a4003c80c9b8b8dc15
+SHA256: 8fcdf3279451d271d84eac112e0e8f458b4792bb771900d1bb20adcf62c21ba8
+Section: utils
+Priority: optional
+Description: A private, local-first personal development instrument
+ Local SQLite-backed desktop application for tracking attributes, skills,
+ knowledge, methods, assessments, projects, engagement sessions, and
+ encrypted backups. User data lives in ~/.personal_os and is preserved
+ on upgrade and uninstall.
+

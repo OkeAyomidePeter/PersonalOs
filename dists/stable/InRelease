@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 28 Dec 2026 02:14:30 +0000
+Label: Personal OS
+Origin: Personal OS
+Suite: stable
+MD5Sum:
+ b3e78aef94ed36530e043e6792403804              146 Release
+ 4ad038ce9499ece1a5e545b8e7044802              781 main/binary-amd64/Packages
+ 6e7258cafbcf6b75b5568c0f11ddf020              549 main/binary-amd64/Packages.gz
+SHA1:
+ 290692a31ee5455718b7a7a267b4479bd0a5ff05              146 Release
+ 6d0bc3e2ead6370841bc9eb99c9eddd955a089e3              781 main/binary-amd64/Packages
+ cc66f4ed9dd84e9c096b55982e0890583c21c214              549 main/binary-amd64/Packages.gz
+SHA256:
+ 22709f60ab07f22dd4571af6620507902fe3e4fd9d1576b1637bf5916543fd1f              146 Release
+ 2b94972e36fafe3406a49c9a8c831582044b1ad4d9a53e700be074dee4cec831              781 main/binary-amd64/Packages
+ b1628bf55f1e12e2738cc2f0f0a1fe5ab74a8670d7a6f42a639f306d19e5cd16              549 main/binary-amd64/Packages.gz
+SHA512:
+ 21ae2faeb3d8aee4b45f52bedfb5840ddb2c2e4020a2bf6e2f2b297f3414c560a46d5f2208ec9c15a54b5606e02942d900496dd6fc454ce530296c10b09ad5be              146 Release
+ 77dbf61c113ec37a6cdb69fc20d5a8b42238bbe39e1004cc6aa7cca362d36ac8dfad50780d86cc233b26e86170284f90896975749f732b8cbd1297b898ebd534              781 main/binary-amd64/Packages
+ 00a0e11de6a479d587f3eff9d2e5e5a2441852bb625dc6135549bb34019f74f4be9c9c6264e489f63a5cf69c7417bb224c61829acbd66617ec00deee923fac1c              549 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQJIBAEBCgAyFiEEtxzcYZf3Ti7PbVRDEZjG2uT9lwcFAmsxxg0UHGF5b281MjI5
+NEBnbWFpbC5jb20ACgkQEZjG2uT9lweAew/8D5n/JdCk1qOBoxlJ67wW/xc8MjvW
+EJv7kw80N3ZRyg/AoyuxyKgqpczHyAJ/P828yduP7HmJEysQg37QEZ4hcTM5CQIZ
+LqDGK96SAOf4a8x+W645PZZYIza1nVl13B+70Go+Ug8m+7s4fEF/bOT3LGuMCHYr
+5M5C1wEbgJFbeSyQFXSIxqw11Znr6q781KJPqzuHE3T4bR7Dwrt58VFLLfuFPLh+
+AtNjY02ejSNm73aV6qVUP2PNWl1Af2WaKE08mAbeGEL6PrjpBNfIPgvZX+WloByD
+IkLqqhYmauhxGLYtcsmPOvCD/n63luwje65TaBLm38JPcFie/IxXteokz/t/SOa1
+lfUOq/YZiBBurjU90JZaEo35mjouFm1CvJMOyS3dwd0IX7NQ9l/S1/5OapNooB0K
+X+xYm5y2jJYfRjxg66/eQRTKUqyv4BJfGsj2OF/kjPVeP2LLM0NF/WAVZfsLi278
+xfWxwWUYSVn9zHBWOYrGvJl0a0VUMHoIgfSyOkyzABk5EiyyprXiSjvEazBhA12g
+mHl5IJp1yTW4/UXni1JJcgwmum2F4s+F2tM37fAR7RbVJJ9dI8JRafgm2TFeksK+
+t0borAEvjVaHW8FFSdlFvhiU08qsp1NKAp8va5N5UfErckDDB5DrOvIbfn8Mvp2+
+/n1jxHRVvmAHxok=
+=J7Jf
+-----END PGP SIGNATURE-----
